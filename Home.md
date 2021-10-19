@@ -6,6 +6,8 @@ Hi,
 
 Shot Manager currently has many features and is pretty stable. There are still several things and paradigms I would like to experiment with it in the future.
 
+* **2021/10/19:** Release 1.5.73 now has OpenTimelineIO 0.13 on Windows! Big step here! Plus improvements and robustness on the Retimer tools and a few nice small features. Next step: the doc! (again)
+
 * **2021/09/21:** Shot Manager 1.5.65 released yesterday, **now available on Blender 2.93 !!!** Youhou!! Well, EDL import and export have been removed so that the add-on can work without OpenTimelineIO, but this is a necessary feature in production so it will come back soon ;)
 
 * **2021/09/14:** I'm working on improving the documentation on ReadTheDoc and implementing a more robust mechanism of feedback in order to inform the user if something went wrong during the installation process. Next release is expected at the end of the week, stay tuned!
