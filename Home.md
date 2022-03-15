@@ -6,6 +6,10 @@ Hi,
 
 Shot Manager currently has many features and is pretty stable. There are still several things and paradigms I would like to experiment with it in the future.
 
+* **2022/03/15:** Today, as for a month now, I'm working on the new Storyboard module. My surprise of the day comes from the fact that in order to avoid an import cycle issue between classes Shot (UAS_ShotManager_Shot) and GreasePencil (GreasePencilProperties), which are each one refering to the other, the use of a PointerProperty introduced in a [Monkey Style](https://blender.stackexchange.com/questions/141913/create-a-tree-of-properties) leads to a read-only attribute. Weird.
+See this thread as an illustration: [Custom pointer property is read only?](https://blender.stackexchange.com/questions/230285/custom-pointer-property-is-read-only).
+So I ended up introducing a CollectionProperty instead, which will do the trick.
+
 * **2021/12/04:** After 1 month of hard work I eventually release V1.6! New UI choices and solutions for more flexibility in the workspaces, more stability, better performances... And a bunch of new cool features such as the conversion of camera binded markers to shots!! Enjoy!
 
 * **2021/10/19:** Release 1.5.73 now has OpenTimelineIO 0.13 on Windows! Big step here! Plus improvements and robustness on the Retimer tools and a few nice small features. Next step: the doc! (again)
