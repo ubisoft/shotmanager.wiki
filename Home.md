@@ -8,7 +8,7 @@ Shot Manager currently has many features and is pretty stable. There are still s
 
 * **2022/06/21:** Last week it was the Animation Film Festival at Annecy (France). I met the Blender team there, it was really great to see them again! Nice talks. They offered me to do a presentation of Shot Manager on their booth and they liked the add-on pretty much. I'm very enthusiastic with the perspective of having more discussions with them and Daniel Lara Martinez.
 
-> I am still improving the upcoming version 2.0. You can follow the development and get the latest pre-releases here: [Shot Manager V2.0 Beta](https://ubisoft-shotmanager.readthedocs.io/en/latest/experimental/experimental.html#experimental)
+  I am still improving the upcoming version 2.0. You can follow the development and get the latest pre-releases here: [Shot Manager V2.0 Beta](https://ubisoft-shotmanager.readthedocs.io/en/latest/experimental/experimental.html#experimental)
 
 * **2022/04/24:** At last! A new version released! And not a small one, this one supports Blender 3.1! There is some sweat in this one, believe me...
 The fact that the Blender Foundation is changing the Python version every here and there from one release to another is **a NIGHTMARE** for developers. I mean, when you have some dependencies such as OpenTimelineIO, that you rely on an official wheel distribution and that this wheel just doesn't exist since the specified version of Python is not supported yet...
