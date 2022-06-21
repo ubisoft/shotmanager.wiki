@@ -14,7 +14,7 @@ Shot Manager currently has many features and is pretty stable. There are still s
 The fact that the Blender Foundation is changing the Python version every here and there from one release to another is **a NIGHTMARE** for developers. I mean, when you have some dependencies such as OpenTimelineIO, that you rely on an official wheel distribution and that this wheel just doesn't exist since the specified version of Python is not supported yet...
 So at the end, and (huge) thanks to the contributors of OpenTimelineIO (Jean-Christophe Morin and Nick Porcino), wheels were created and I eventually added them inside the Shot Manager add-on package (instead of waiting for there official online publish on pypi.org).
 
-> In the meantime I'm actively working on Shot Manager V2! Big addition there: a full storyboarding workflow! Will support 2D as well as 2.5D grease pencil drawings. A REVOLUTION here! 🤩
+  In the meantime I'm actively working on Shot Manager V2! Big addition there: a full storyboarding workflow! Will support 2D as well as 2.5D grease pencil drawings. A REVOLUTION here! 🤩
 **A public beta release should come out mid-May. Stay tuned!**
 
 * **2022/03/15:** Today, as for a month now, I'm working on the new Storyboard module. My surprise of the day comes from the fact that in order to avoid an import cycle issue between classes Shot (UAS_ShotManager_Shot) and GreasePencil (GreasePencilProperties), which are each one referring to the other, the use of a PointerProperty introduced in a [Monkey Style](https://blender.stackexchange.com/questions/141913/create-a-tree-of-properties) leads to a read-only attribute. Weird.
