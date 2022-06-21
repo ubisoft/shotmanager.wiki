@@ -6,11 +6,15 @@ Hi,
 
 Shot Manager currently has many features and is pretty stable. There are still several things and paradigms I would like to experiment with it in the future.
 
+* **2022/06/21:** Last week it was the Animation Film Festival at Annecy (France). I met the Blender team there, it was really great to see them again! Nice talks. They offered me to do a presentation of Shot Manager on their booth and they liked the add-on pretty much. I'm very enthusiastic with the perspective of having more discussions with them and Daniel Lara Martinez.
+
+> I am still improving the upcoming version 2.0. You can follow the development and get the latest pre-releases here: [Shot Manager V2.0 Beta](https://ubisoft-shotmanager.readthedocs.io/en/latest/experimental/experimental.html#experimental)
+
 * **2022/04/24:** At last! A new version released! And not a small one, this one supports Blender 3.1! There is some sweat in this one, believe me...
 The fact that the Blender Foundation is changing the Python version every here and there from one release to another is **a NIGHTMARE** for developers. I mean, when you have some dependencies such as OpenTimelineIO, that you rely on an official wheel distribution and that this wheel just doesn't exist since the specified version of Python is not supported yet...
 So at the end, and (huge) thanks to the contributors of OpenTimelineIO (Jean-Christophe Morin and Nick Porcino), wheels were created and I eventually added them inside the Shot Manager add-on package (instead of waiting for there official online publish on pypi.org).
 
-In the meantime I'm actively working on Shot Manager V2! Big addition there: a full storyboarding workflow! Will support 2D as well as 2.5D grease pencil drawings. A REVOLUTION here! 🤩
+> In the meantime I'm actively working on Shot Manager V2! Big addition there: a full storyboarding workflow! Will support 2D as well as 2.5D grease pencil drawings. A REVOLUTION here! 🤩
 **A public beta release should come out mid-May. Stay tuned!**
 
 * **2022/03/15:** Today, as for a month now, I'm working on the new Storyboard module. My surprise of the day comes from the fact that in order to avoid an import cycle issue between classes Shot (UAS_ShotManager_Shot) and GreasePencil (GreasePencilProperties), which are each one referring to the other, the use of a PointerProperty introduced in a [Monkey Style](https://blender.stackexchange.com/questions/141913/create-a-tree-of-properties) leads to a read-only attribute. Weird.
