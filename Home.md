@@ -7,6 +7,7 @@ Hi,
 Shot Manager currently has many features and is pretty stable. There are still several things and paradigms I would like to experiment with it in the future.
 
 * **2022/08/10:** Today it a great day! Official launch of Shot Manager 2.0! All along with a teaser to illustrate the main lines of the storyboard workflow!
+
   I'm glad to see all that online. The last 10 days were really busy. We wanted to do the release during Siggraph, and here it is!
   This allows some issues to be closed, and I opened some new ones to track the new features development and the roadmap. I am also updating the documentation. There is still this strong need for video tutorials though :D I'll try to work on some during the next few weeks...
 
